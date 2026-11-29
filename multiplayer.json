@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "version": "2026.11.27.34",
-  "publishedAt": "2026-11-29T22:27:00Z",
+  "version": "2026.11.27.35",
+  "publishedAt": "2026-11-29T22:38:00Z",
   "packageUrl": "https://83.218.211.15:30124/download/Trace-Multiplayer-Client.zip",
-  "sha256": "a9629dfd21891fc1c8fec466ecc1e881d69f8a56151b95bb06ee1a8d4cba6d28",
-  "size": 129724479,
+  "sha256": "bd8d724c257f91f2fd1d757e1cc7145af66b415456af34e35c65291f31af9cb3",
+  "size": 129726501,
   "source": {
     "repository": "https://github.com/avalon-1337/trace-mp",
-    "commit": "0e271e865b205cf1440e8304c8003632e0741d41",
+    "commit": "c7538f3d1d68beb280ee45c5984a918a4415bc7f",
     "path": "OwnMultiplayer"
   },
   "resources": {
@@ -21,13 +21,13 @@
     ]
   },
   "installer": {
-    "version": "2026.11.27.34",
-    "packageUrl": "https://raw.githubusercontent.com/r33fr3-blip/tracemp-updates/a036fec1c43ef0b40046d1144a0a485cf958b778/Trace-Multiplayer-Setup.exe",
-    "sha256": "5a9c1ae83d7e703f3f68ad4df3c3a8a6dd982c37c390602e1957dfd334ecb84e",
-    "size": 98751079,
+    "version": "2026.11.27.35",
+    "packageUrl": "https://raw.githubusercontent.com/r33fr3-blip/tracemp-updates/5361cfdfb82467be6d71212227ae0e91c04037a6/Trace-Multiplayer-Setup.exe",
+    "sha256": "31beb07c624938de369c27d19b1784299e0bc6c8b1112ae4f2c7a78058c63f26",
+    "size": 98726162,
     "source": {
       "repository": "https://github.com/avalon-1337/trace-mp",
-      "commit": "0e271e865b205cf1440e8304c8003632e0741d41",
+      "commit": "c7538f3d1d68beb280ee45c5984a918a4415bc7f",
       "path": "OwnMultiplayer/Installer"
     }
   }
