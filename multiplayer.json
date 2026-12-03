@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "version": "2026.11.27.122",
-  "publishedAt": "2026-12-03T14:40:57Z",
-  "packageUrl": "https://github.com/r33fr3-blip/tracemp-updates/releases/download/v2026.11.27.122/Trace-Multiplayer-Client.zip",
-  "sha256": "e575fc56eca24c663a3e74306ad640240b027079229c91d960746d2a8ecd699f",
-  "size": 293573766,
+  "version": "2026.11.27.123",
+  "publishedAt": "2026-12-03T16:00:58Z",
+  "packageUrl": "https://github.com/r33fr3-blip/tracemp-updates/releases/download/v2026.11.27.123/Trace-Multiplayer-Client.zip",
+  "sha256": "c77ef77f0c401d4c3262746427d4db63de45353249b4ebb3b33b48d692bd53ad",
+  "size": 293608449,
   "source": {
     "repository": "https://github.com/r33fr3-blip/tracemp-updates",
-    "tag": "v2026.11.27.122"
+    "tag": "v2026.11.27.123"
   },
   "resources": {
     "version": "1.0.1",
@@ -20,14 +20,14 @@
     ]
   },
   "installer": {
-    "version": "2026.11.27.122",
-    "packageUrl": "https://raw.githubusercontent.com/r33fr3-blip/tracemp-updates/57452e4602236fb7bfe82b36791349ceb289da76/Trace-Multiplayer-Setup.exe",
-    "sha256": "7aae596181fe1b75e7ab56824a01437aeca5c4c1d5d37c1be892108e082e81ad",
+    "version": "2026.11.27.123",
+    "packageUrl": "https://raw.githubusercontent.com/r33fr3-blip/tracemp-updates/23b0353d988d75def4d6334b95a9e50375a94069/Trace-Multiplayer-Setup.exe",
+    "sha256": "ace5f7bb6992b423ce3cd0b2bb62884b72195f0d86dff2bdd22cc4f34eb19d41",
     "size": 50490061,
-    "offlineSize": 206037254,
+    "offlineSize": 206032149,
     "source": {
       "repository": "https://github.com/r33fr3-blip/tracemp-updates",
-      "commit": "57452e4602236fb7bfe82b36791349ceb289da76",
+      "commit": "23b0353d988d75def4d6334b95a9e50375a94069",
       "path": "Trace-Multiplayer-Setup.exe"
     }
   }
